@@ -421,6 +421,54 @@ a:hover {
   padding: 2px 0;
 }
 
+.archive-intro {
+  margin: 0 0 9px;
+  color: #59636b;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 9px;
+  border: 1px dashed #c5cdd3;
+  background: #eceff1;
+  color: #737d85;
+  font-style: italic;
+  text-align: center;
+}
+
+.archive-posts {
+  margin: 0;
+}
+
+.archive-post {
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px dotted #b8c0c6;
+}
+
+.archive-post:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.archive-post-category {
+  padding: 3px 6px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #c5cdd3;
+  background: #e6e9eb;
+  color: #536b80;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.archive-count {
+  margin: 8px 0 0;
+  color: #59636b;
+  font-weight: bold;
+  text-align: right;
+}
+
 .ad-box {
   margin-bottom: 9px;
   padding: 5px;
@@ -607,7 +655,6 @@ a:hover {
     margin-right: 0;
   }
 }
-
 
 /* Потусторонняя форма регистрации / договор */
 .contract-body {
